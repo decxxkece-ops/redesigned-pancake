@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
+  "serverHost": "creamsmp.mcsh.gg",
+  "serverPort": 11018,
   "botUsername": "MyBot",
   "botChunk": 1
 }
